@@ -1,0 +1,1 @@
+Life comes pre-made with a custom registrator
