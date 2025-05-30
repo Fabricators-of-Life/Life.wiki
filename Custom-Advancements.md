@@ -1,0 +1,1 @@
+When developing custom advancements for Life we recommend using the predestined advancement page ("life-addons") for smaller additions but if your project is bigger create your own tab but DO NOT use ("life") as that is added for official mod addons.
