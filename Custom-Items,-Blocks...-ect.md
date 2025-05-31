@@ -1,1 +1,1 @@
-Life comes pre-made with a custom registrator
+Life comes pre-made with a custom Registrar class extended in it. This is to help provide a easier way to create Items, & Blocks. Block Entities, Effects, Enchantments & more
